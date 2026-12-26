@@ -1,0 +1,16 @@
+[
+  { "funil": "lovetrack-gram", "nome": "Entrada", "caminho": "index.html", "ordem": 0, "checkout": false },
+  { "funil": "lovetrack-gram", "nome": "Alvo", "caminho": "alvo.html", "ordem": 1, "checkout": false },
+  { "funil": "lovetrack-gram", "nome": "Pentest", "caminho": "pentest.html", "ordem": 2, "checkout": false },
+  { "funil": "lovetrack-gram", "nome": "Instagram", "caminho": "instagram.html", "ordem": 3, "checkout": false },
+  { "funil": "lovetrack-gram", "nome": "Relatorio", "caminho": "relatorio.html", "ordem": 4, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Front CTA", "caminho": "cta.html", "ordem": 5, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Upsell 1", "caminho": "upsell/up1", "ordem": 6, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Upsell 2", "caminho": "upsell/up2", "ordem": 7, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Upsell 3", "caminho": "upsell/up3", "ordem": 8, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Upsell 4", "caminho": "upsell/up4", "ordem": 9, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Upsell 5", "caminho": "upsell/up5", "ordem": 10, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Upsell 6", "caminho": "upsell/up6", "ordem": 11, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Upsell 7", "caminho": "upsell/up7", "ordem": 12, "checkout": true },
+  { "funil": "lovetrack-gram", "nome": "Obrigado", "caminho": "upsell/thankyou", "ordem": 13, "checkout": false }
+]

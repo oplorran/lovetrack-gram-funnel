@@ -1,0 +1,31 @@
+{
+  "nome": "LoveTrack Gram",
+  "funil": "lovetrack-gram",
+  "descricao": "Funil LoveTrack Gram (site separado), sobre o molde Express da Cupula Manager.",
+  "pixelPadraoEnv": "FB_PIXEL_ID",
+  "apiCliente": "local",
+  "cloaking": {
+    "ativo": false,
+    "bloquearPaises": [],
+    "bloquearDesktop": false,
+    "exigirClique": false
+  },
+  "hub": [
+    { "nome": "Ingles", "rota": "/en/" },
+    { "nome": "Planos", "rota": "/en/cta.html" }
+  ],
+  "robo": {
+    "rotaConfig": "/api/insta/config",
+    "chaveLead": "insta_lead_captured",
+    "generoPadrao": "female",
+    "seletorTelefone": "",
+    "seletorCodigoPais": "",
+    "seletorUsuario": "#iUser",
+    "seletorIniciar": "#psBtn",
+    "seletorGenero": ".g-btn",
+    "seletorSpy": "",
+    "fnGenero": "",
+    "fnIniciar": "",
+    "seletorAvancar": "#ctaBtn"
+  }
+}

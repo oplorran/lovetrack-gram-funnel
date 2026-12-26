@@ -1,0 +1,90 @@
+[
+  {
+    "idioma": "en",
+    "pagina": "cta.html",
+    "chave": "gram",
+    "url": "https://go.centerpag.com/PPU38CQIJ6L?upsell=true",
+    "product_code": "PPU38CQIJ6L",
+    "arquivo": "cta.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "cta.html",
+    "chave": "br",
+    "url": "https://go.centerpag.com/PPU38CQIEBA?upsell=true",
+    "product_code": "PPU38CQIEBA",
+    "arquivo": "cta.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "relatorio.html",
+    "chave": "relatoriogram",
+    "url": "https://go.centerpag.com/PPU38CQIJ6L?upsell=true",
+    "product_code": "PPU38CQIJ6L",
+    "arquivo": "relatorio.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "relatorio.html",
+    "chave": "relatoriobr",
+    "url": "https://go.centerpag.com/PPU38CQIEBA?upsell=true",
+    "product_code": "PPU38CQIEBA",
+    "arquivo": "relatorio.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "upsell/up1",
+    "chave": "up1",
+    "url": "https://go.centerpag.com/PPU38CQIEBD?upsell=true",
+    "product_code": "PPU38CQIEBD",
+    "arquivo": "upsell/up1/index.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "upsell/up2",
+    "chave": "up2",
+    "url": "https://api.paggins.com/offers/7e68436c-cb69-479c-93fd-3f27e4268532/accept?offerProductId=95894657-dc33-4c0f-a0e4-8afe63f5c4ef",
+    "product_code": "95894657-dc33-4c0f-a0e4-8afe63f5c4ef",
+    "arquivo": "upsell/up2/index.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "upsell/up3",
+    "chave": "up3",
+    "url": "https://api.paggins.com/offers/b58ce0ed-adeb-4add-b99a-64ee03ba2319/accept?offerProductId=6b5dc238-d8c9-4599-8881-a57d64652932",
+    "product_code": "6b5dc238-d8c9-4599-8881-a57d64652932",
+    "arquivo": "upsell/up3/index.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "upsell/up4",
+    "chave": "up4",
+    "url": "https://api.paggins.com/offers/bac969cf-c4e0-4e23-a7dd-27dbf09d177c/accept?offerProductId=94691f48-1af3-4479-82a9-765cbf623c14",
+    "product_code": "94691f48-1af3-4479-82a9-765cbf623c14",
+    "arquivo": "upsell/up4/index.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "upsell/up5",
+    "chave": "up5",
+    "url": "https://api.paggins.com/offers/a61969d7-ec42-49a7-a760-e3a3915cb702/accept?offerProductId=ac15405f-3c27-40ea-91b8-2ef614cdf643",
+    "product_code": "ac15405f-3c27-40ea-91b8-2ef614cdf643",
+    "arquivo": "upsell/up5/index.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "upsell/up6",
+    "chave": "up6",
+    "url": "https://api.paggins.com/offers/811a12c8-7f85-455f-a730-d0dff1dd5502/accept?offerProductId=a145c149-a27b-4720-a552-75be593e79b6",
+    "product_code": "a145c149-a27b-4720-a552-75be593e79b6",
+    "arquivo": "upsell/up6/index.html"
+  },
+  {
+    "idioma": "en",
+    "pagina": "upsell/up7",
+    "chave": "up7",
+    "url": "https://api.paggins.com/offers/e1562d68-7ecd-4e6c-bcfb-6c914a3777d1/accept?offerProductId=7bdaf0d5-4298-409b-b8c3-bae5499257e7",
+    "product_code": "7bdaf0d5-4298-409b-b8c3-bae5499257e7",
+    "arquivo": "upsell/up7/index.html"
+  }
+]
